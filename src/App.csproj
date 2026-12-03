@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <AssemblyName>silksong-presets-2026</AssemblyName>
+  </PropertyGroup>
+</Project>
+# page-3vjh-5cd673
